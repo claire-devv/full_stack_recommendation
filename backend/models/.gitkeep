@@ -1,0 +1,3 @@
+This file keeps the `models` directory under version control. After you run
+`train.py` the trained recommendations dictionary will be saved here as
+`model.pkl`.
